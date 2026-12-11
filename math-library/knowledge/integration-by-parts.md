@@ -13,10 +13,10 @@ Products such as:
 ...
 
 ### Choosing u: LIPET
-L — Logarithmic     
+L — Logarithmic : $\ln x$   
 I — Inverse trigonometric   
-P — Power of x  
-E — Exponential     
+P — Power of x :  $4x^2$  
+E — Exponential : $e^{2x}$     
 T — Trigonometric   
 
 ### Important Classification

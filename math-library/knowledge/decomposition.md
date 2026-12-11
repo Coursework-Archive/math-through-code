@@ -14,6 +14,146 @@ $$
 \text{Perform polynomial long division first.}
 $$
 
+## Partial Fraction Decomposition Rules
+
+### Step 1 — Compare Polynomial Degrees
+
+Before decomposing, compare the degree of the
+numerator $P(x)$ and denominator $Q(x)$.
+
+- $\deg(P)<\deg(Q)$ → Decompose directly.
+- $\deg(P)\geq\deg(Q)$ → Perform polynomial long division first.
+
+### Step 2 — Factor the Denominator
+
+Factor the denominator completely and identify
+the type of each factor.
+
+| Denominator Factor | Required Term |
+|---|---|
+| Linear | $\frac{A}{x-a}$ |
+| Repeated linear | $\frac{A}{x-a}+\frac{B}{(x-a)^2}$ |
+| Irreducible quadratic | $\frac{Ax+B}{x^2+bx+c}$ |
+| Repeated irreducible quadratic | $\frac{Ax+B}{x^2+bx+c}+\frac{Cx+D}{(x^2+bx+c)^2}$ |
+
+---
+
+### Case 1 — Distinct Linear Factors
+
+Each linear factor requires a constant numerator.
+
+```math
+\frac{P(x)}{(x-a)(x-b)(x-c)}
+=
+\frac{A}{x-a}
++\frac{B}{x-b}
++\frac{C}{x-c}
+```
+
+### Case 2 — Repeated Linear Factors
+
+Include a separate term for every power of the
+repeated factor.
+
+```math
+\frac{P(x)}{(x-a)^3}
+=
+\frac{A}{x-a}
++\frac{B}{(x-a)^2}
++\frac{C}{(x-a)^3}
+```
+
+### Case 3 — Distinct Irreducible Quadratic Factors
+
+Each irreducible quadratic factor requires a
+linear numerator.
+
+```math
+\frac{P(x)}{(x^2+4)(x^2+9)}
+=
+\frac{Ax+B}{x^2+4}
++\frac{Cx+D}{x^2+9}
+```
+
+### Case 4 — Repeated Irreducible Quadratic Factors
+
+Include a separate linear numerator for every
+power of the repeated quadratic factor.
+
+```math
+\frac{P(x)}{(x^2+4)^2}
+=
+\frac{Ax+B}{x^2+4}
++\frac{Cx+D}{(x^2+4)^2}
+```
+
+### Case 5 — Mixed Factors
+
+Apply the appropriate rule to each factor
+independently.
+
+```math
+\begin{aligned}
+\frac{P(x)}{(x-1)^2(x+2)(x^2+4)}
+&=
+\frac{A}{x-1}
++\frac{B}{(x-1)^2}\\[6pt]
+&\quad+\frac{C}{x+2}
++\frac{Dx+E}{x^2+4}
+\end{aligned}
+```
+
+---
+
+## Recognition Rules
+
+```math
+\boxed{
+\begin{aligned}
+\text{Linear factor}
+&\Longrightarrow A\\[6pt]
+\text{Quadratic factor}
+&\Longrightarrow Ax+B\\[6pt]
+\text{Repeated factor}
+&\Longrightarrow \text{Include every power}
+\end{aligned}
+}
+```
+
+For each fully factored denominator:
+
+- Use one unknown coefficient per linear factor power.
+- Use two unknown coefficients per irreducible
+  quadratic factor power.
+- Do not skip powers of repeated factors.
+- Do not reuse unknown coefficients for different terms.
+
+### Verification Rule
+
+The total number of unknown coefficients must equal
+the degree of the denominator.
+
+```math
+\boxed{
+\text{Number of unknown coefficients}=\deg(Q)
+}
+```
+
+This rule applies to the proper rational expression
+after polynomial long division, if necessary.
+
+---
+
+## Solving for Unknown Coefficients
+
+1. Multiply both sides by the common denominator.
+2. Substitute roots of linear factors to eliminate terms.
+3. Expand the remaining expressions if necessary.
+4. Equate coefficients of matching powers of $x$.
+5. Solve the remaining system of equations.
+6. Substitute the coefficients into the decomposition.
+7. Integrate each term separately.
+8. Include the constant of integration $C$.
 
 ## Integration Rule After Partial Fraction Decomposition
 
