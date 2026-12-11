@@ -120,7 +120,23 @@ $$
 
 Reference Pythagorean Indentities for u-substitution with Odd-trigonometric $\cos$ or $\sin$ terms
 
+```math
+\begin{aligned}
+\text{Sine power is odd:} \quad
+&\text{Save } \sin x \\
+&\text{Use } \sin^2 x=1-\cos^2 x \\
+&\text{Let } u=\cos x \\[10pt]
+\text{Cosine power is odd:} \quad
+&\text{Save } \cos x \\
+&\text{Use } \cos^2 x=1-\sin^2 x \\
+&\text{Let } u=\sin x
+\end{aligned}
+```
+
 Reference Half Angle Identities for u-sustitution with Even-trigonometric  $\cos$ or $\sin$ terms
+
+
+Both powers are even	Use power-reduction identities.
 
 $$
 \int \tan^m(x)\sec^n(x)\,dx
@@ -168,6 +184,63 @@ $$
 ---
 
 # Inverse Trigonometric Functions
+
+## Reciprocal Functions vs. Inverse Functions
+
+A reciprocal function returns the reciprocal of a
+trigonometric value.
+
+An inverse trigonometric function returns an angle
+from a trigonometric value.
+
+| Function | Reciprocal | Inverse Function |
+|---|---|---|
+| $\sin x$ | $\csc x$ | $\arcsin x$ |
+| $\cos x$ | $\sec x$ | $\arccos x$ |
+| $\tan x$ | $\cot x$ | $\arctan x$ |
+| $\sec x$ | $\cos x$ | $\operatorname{arcsec} x$ |
+| $\csc x$ | $\sin x$ | $\operatorname{arccsc} x$ |
+| $\cot x$ | $\tan x$ | $\operatorname{arccot} x$ |
+
+Do not confuse an inverse trigonometric function
+with a reciprocal function.
+
+## Inverse Trigonometric Relationships
+
+```math
+\begin{aligned}
+\sin\theta=y
+&\Longrightarrow \theta=\arcsin y\\[6pt]
+\cos\theta=y
+&\Longrightarrow \theta=\arccos y\\[6pt]
+\tan\theta=y
+&\Longrightarrow \theta=\arctan y
+\end{aligned}
+```
+
+These relationships assume the appropriate principal
+angle ranges.
+
+### Inverses of Reciprocal Trigonometric Functions
+
+```math
+\boxed{
+\operatorname{arcsec}x
+=\arccos\left(\frac{1}{x}\right)
+}
+```
+
+```math
+\boxed{
+\operatorname{arccsc}x
+=\arcsin\left(\frac{1}{x}\right)
+}
+```
+
+Both identities require $\lvert x\rvert\geq 1$
+and the corresponding principal range conventions.
+
+---
 
 ## Principal Domains and Ranges
 
@@ -278,14 +351,17 @@ $$
 \cos(2x)=1-2\sin^2x
 ```
 
-## Half-Angle Identities
+## Half-Angle and Power-Reduction Identities
+
+Use power-reduction identities when both sine and cosine
+have even powers.
 
 ```math
-\sin^2x=\frac{1-\cos(2x)}{2}
+\sin^2 x=\frac{1-\cos(2x)}{2}
 ```
 
 ```math
-\cos^2x=\frac{1+\cos(2x)}{2}
+\cos^2 x=\frac{1+\cos(2x)}{2}
 ```
 
 ### Equivalent Forms
@@ -455,3 +531,45 @@ $\int \cos(mx)\cos(nx)\,dx$
 \quad\Longleftrightarrow\quad
 \int\cos x\,dx=\sin x+C}
 ```
+## Quick Recognition — Inverse Trigonometric Functions
+
+Applying an inverse trigonometric function does not
+reverse the ratio. Taking a reciprocal reverses the ratio.
+
+| Original Equation | Inverse Conversion | Reverse Ratio? |
+|---|---|---|
+| $\sin\theta=\frac{a}{b}$ | $\theta=\arcsin\left(\frac{a}{b}\right)$ | No |
+| $\cos\theta=\frac{a}{b}$ | $\theta=\arccos\left(\frac{a}{b}\right)$ | No |
+| $\tan\theta=\frac{a}{b}$ | $\theta=\arctan\left(\frac{a}{b}\right)$ | No |
+| $\sec\theta=\frac{a}{b}$ | $\theta=\arccos\left(\frac{b}{a}\right)$ | Yes |
+| $\csc\theta=\frac{a}{b}$ | $\theta=\arcsin\left(\frac{b}{a}\right)$ | Yes |
+| $\cot\theta=\frac{a}{b}$ | $\theta=\arctan\left(\frac{b}{a}\right)$ | Yes |
+
+These conversions assume appropriate angle ranges
+and nonzero denominators.
+
+### Memory Rule
+
+```math
+\boxed{
+\begin{aligned}
+\text{Inverse}
+&\Longrightarrow\text{Keep the ratio}\\[6pt]
+\text{Reciprocal}
+&\Longrightarrow\text{Reverse the ratio}
+\end{aligned}
+}
+```
+
+The ratio is reversed only when converting to a
+reciprocal trigonometric function.
+
+```math
+\begin{aligned}
+\sec\theta&\longrightarrow\cos\theta\\
+\csc\theta&\longrightarrow\sin\theta\\
+\cot\theta&\longrightarrow\tan\theta
+\end{aligned}
+```
+
+---
